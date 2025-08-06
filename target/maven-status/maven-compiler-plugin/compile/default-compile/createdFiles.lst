@@ -1,0 +1,14 @@
+com\example\usermanagement\model\Status.class
+com\example\usermanagement\controller\UserController.class
+com\example\usermanagement\exception\EmailAlreadyExistsException.class
+com\example\usermanagement\exception\GlobalExceptionHandler.class
+com\example\usermanagement\service\impl\UserServiceImpl.class
+com\example\usermanagement\model\User.class
+com\example\usermanagement\repository\UserRepository.class
+com\example\usermanagement\service\UserService.class
+com\example\usermanagement\model\Role.class
+com\example\usermanagement\dto\UserDto.class
+com\example\usermanagement\service\impl\CustomUserDetailsService.class
+com\example\usermanagement\UserManagementApplication.class
+com\example\usermanagement\model\response\ErrorResponse.class
+com\example\usermanagement\security\SecurityConfig.class
